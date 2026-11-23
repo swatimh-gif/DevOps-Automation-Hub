@@ -48,6 +48,7 @@ jobs:
           context: .
           file: ./Dockerfile
           push: false
+          load: true
           tags: devops-automation-hub:latest
 
       - name: 🩺 Container Health Check Smoke Test
